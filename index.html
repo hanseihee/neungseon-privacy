@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>능선 - 등산로 지도 | 개인정보 처리방침 · 지원</title>
+<title>능선 - 등산로 지도 | 개인정보 처리방침 · 이용약관 · 지원</title>
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
@@ -36,8 +36,8 @@
 <main>
   <section class="card" id="privacy">
     <h2>개인정보 처리방침</h2>
-    <p><span class="pill">회원가입 없음</span><span class="pill">수집하는 개인정보 없음</span><span class="pill">광고·분석 도구 없음</span></p>
-    <p>능선(이하 “앱”)은 이용자의 개인정보를 수집하거나 서버로 전송하지 않습니다. 앱에는 회원가입·로그인 기능이 없으며, 광고 SDK와 사용 분석 도구를 넣지 않았습니다.</p>
+    <p><span class="pill">회원가입 없음</span><span class="pill">위치·산행 기록 전송 없음</span><span class="pill">광고·분석 도구 없음</span></p>
+    <p>능선(이하 “앱”)은 위치와 산행 기록을 서버로 전송하지 않습니다. 앱에는 회원가입·로그인 기능이 없으며, 광고 SDK와 사용 분석 도구를 넣지 않았습니다. 서버에 저장되는 정보는 이용자가 커뮤니티에 직접 올린 글·사진과 그에 필요한 익명 기기 계정뿐입니다(아래 5항).</p>
     <h3>1. 위치 정보</h3>
     <p>지도에 현재 위치를 표시하고, 산행을 기록하고, 코스 이탈과 정상 도착을 알려 주기 위해 기기의 위치를 사용합니다. 위치는 기기 안에서만 처리되며 개발자를 포함한 누구에게도 전송되지 않습니다. 산행을 기록하는 동안에만 화면이 꺼진 상태에서도 위치를 사용합니다(상태 막대에 표시됩니다).</p>
     <h3>2. 기기에 저장되는 정보</h3>
@@ -46,9 +46,42 @@
     <p>바탕지도와 지형 음영을 표시하기 위해 지도 타일 서버(OpenFreeMap, Amazon Web Services의 공개 지형 타일)에 타일을 요청합니다. 타일은 화면에 보이는 지도 영역 단위로 요청하므로, 요청을 받는 서버는 기기의 IP 주소·앱 이름과 함께 <strong>어느 지역의 지도를 보고 있는지</strong>(산행 중 지도가 내 위치를 따라갈 때는 그 주변 영역)를 알 수 있습니다. 앱은 GPS 좌표나 산행 기록 자체를 보내지 않으며, 개발자는 이 요청을 받거나 저장하지 않습니다. 이 요청이 싫다면 바탕지도를 미리 저장해 두거나 비행기 모드에서 쓸 수 있고, 등산로·코스 정보는 앱에 들어 있어 인터넷 없이 동작합니다.</p>
     <h3>4. 알림</h3>
     <p>코스 이탈·정상 도착·일몰 주의 알림은 기기 안에서 만든 로컬 알림입니다. 푸시 서버를 사용하지 않습니다.</p>
-    <h3>5. 문의</h3>
-    <p>개인정보 관련 문의: <a href="mailto:realmasse@gmail.com">realmasse@gmail.com</a></p>
-    <p class="muted">시행일: 2026년 12월 2일 (지도 타일 설명 보강)</p>
+    <h3>5. 커뮤니티</h3>
+    <p>커뮤니티에 글을 쓰려고 하면 앱이 이 기기 전용 익명 계정을 만들어 기기의 키체인에 보관합니다. 이메일·전화번호·이름은 받지 않습니다. 서버(Supabase, 대한민국 서울 리전)에 저장되는 정보는 다음과 같습니다.</p>
+    <ul>
+      <li>익명 계정 ID, 이용자가 정한 닉네임, 이용 규칙 동의 시각</li>
+      <li>이용자가 올린 글, 사진, 글을 쓴 산과 시각</li>
+      <li>이용자가 한 신고(사유)와 차단 목록</li>
+    </ul>
+    <p>올린 글·사진·닉네임은 앱을 쓰는 누구나 볼 수 있습니다. 사진은 올리기 전에 기기에서 다시 저장해 촬영 위치(GPS) 등 EXIF 정보를 지웁니다. 이 정보는 커뮤니티를 운영하고 신고를 처리하는 데에만 쓰며, 판매하거나 광고·추적에 쓰지 않습니다. 서버 요청 과정에서 서비스 제공자(Supabase)가 IP 주소를 운영 로그로 잠시 보관할 수 있습니다.</p>
+    <p><strong>삭제:</strong> 내 글은 글 메뉴에서 언제든 지울 수 있습니다. 설정 › 커뮤니티 › ‘커뮤니티 계정과 글 모두 삭제’를 누르면 계정·글·사진·신고·차단 기록이 서버에서 즉시 삭제됩니다. 앱을 지우기 전에 이 기능으로 삭제해 주세요(앱을 지우면 기기의 계정 정보가 사라져 앱에서 삭제할 수 없게 됩니다. 이 경우 아래 메일로 요청하면 지워 드립니다).</p>
+    <h3>6. 문의</h3>
+    <p>개인정보 관련 문의·삭제 요청: <a href="mailto:realmasse@gmail.com">realmasse@gmail.com</a></p>
+    <p class="muted">시행일: 2026년 12월 2일 (커뮤니티 추가)</p>
+  </section>
+
+  <section class="card" id="terms-ko">
+    <span id="terms"></span>
+    <h2>커뮤니티 이용약관</h2>
+    <p>능선 커뮤니티에 글이나 사진을 올리면 아래 약관에 동의한 것으로 봅니다.</p>
+    <h3>1. 올릴 수 없는 콘텐츠 — 무관용 원칙</h3>
+    <ul>
+      <li>욕설, 비하, 혐오·차별 표현, 괴롭힘, 위협</li>
+      <li>음란물, 폭력적이거나 잔인한 콘텐츠</li>
+      <li>광고·홍보·스팸, 같은 글 반복</li>
+      <li>다른 사람의 개인정보(얼굴이 알아볼 수 있게 나온 사진을 동의 없이 올리는 것 포함), 저작권을 침해하는 사진·글</li>
+      <li>통제 구간 출입, 금지된 야영·취사 등 법이나 공원 규정을 어기도록 부추기는 내용, 불법 정보</li>
+    </ul>
+    <p>이런 콘텐츠는 발견하는 즉시 지우며, 올린 사람은 커뮤니티 이용을 막습니다.</p>
+    <h3>2. 신고와 처리</h3>
+    <p>모든 글에서 ‘신고’와 ‘이 사용자 차단’을 쓸 수 있습니다. 신고한 글은 신고한 사람에게 바로 보이지 않게 되고, 신고가 3건 쌓인 글은 자동으로 숨겨집니다. 운영자는 신고를 24시간 안에 확인해 글을 지우거나 되살리고, 필요하면 작성자의 이용을 막습니다. 차단한 사람의 글은 내 화면에 보이지 않습니다.</p>
+    <h3>3. 콘텐츠의 권리</h3>
+    <p>올린 글과 사진의 권리는 올린 사람에게 있습니다. 올린 사람은 능선이 그 콘텐츠를 앱 안에서 다른 이용자에게 보여 주는 데 필요한 범위에서 무상으로 이용하는 것을 허락합니다. 글을 지우면 이 허락도 끝납니다.</p>
+    <h3>4. 책임</h3>
+    <p>커뮤니티의 길 상태·통제 정보는 이용자가 올린 것으로, 정확성을 보장하지 않습니다. 산행 전 국립공원공단·지자체의 공식 공지를 확인하세요.</p>
+    <h3>5. 신고·문의</h3>
+    <p><a href="mailto:realmasse@gmail.com">realmasse@gmail.com</a></p>
+    <p class="muted">시행일: 2026년 12월 2일</p>
   </section>
 
   <section class="card" id="support-ko">
@@ -69,9 +102,21 @@
 
   <section class="card" lang="en">
     <h2>Privacy Policy (English)</h2>
-    <p>Neungseon has no accounts and collects no personal data. There are no ads or analytics SDKs. Your location is processed only on your device to show your position, record hikes, and alert you when you leave a route or reach a summit; it is never sent to the developer or anyone else. Hike records, summit check-ins, saved routes, and settings stay on your device and are deleted with the app. They leave the device only when you choose to export a GPX file or share your location.</p>
+    <p>Neungseon has no sign-up and never sends your location or hike records to a server. There are no ads or analytics SDKs. Your location is processed only on your device to show your position, record hikes, and alert you when you leave a route or reach a summit; it is never sent to the developer or anyone else. Hike records, summit check-ins, saved routes, and settings stay on your device and are deleted with the app. They leave the device only when you choose to export a GPX file or share your location.</p>
     <p>To display base maps and hillshade, the app requests map tiles from OpenFreeMap and public terrain tiles on Amazon Web Services. Tiles are requested for the map area on screen, so these servers can see your IP address, the app name and which area of the map you are viewing (while tracking a hike, the area around you). The app never sends your GPS coordinates or hike records, and the developer does not receive or store these requests. You can save base maps in advance or use airplane mode to avoid them. Trail and course data is bundled in the app and works offline. Notifications are generated locally on the device.</p>
-    <p>Contact: <a href="mailto:realmasse@gmail.com">realmasse@gmail.com</a> · Effective December 2, 2026</p>
+    <p><strong>Community.</strong> When you first post to the community, the app creates an anonymous account for this device and keeps it in the device Keychain; no email, phone number or name is collected. The server (Supabase, Seoul region) stores the anonymous account ID, your nickname and the time you agreed to the community rules; the posts, photos, mountain and time you post; and your reports (with reasons) and block list. Posts, photos and nicknames are visible to everyone who uses the app. Photos are re-encoded on your device before upload, which removes EXIF metadata including GPS location. This data is used only to run the community and handle reports; it is never sold or used for ads or tracking. The hosting provider may briefly keep IP addresses in operational logs.</p>
+    <p><strong>Deletion.</strong> Delete any of your posts from its menu. Settings › Community › “Delete community account and posts” immediately deletes your account, posts, photos, reports and blocks from the server. Please use it before deleting the app (the account key is lost with the app); otherwise email us and we will delete it.</p>
+    <p>Contact and deletion requests: <a href="mailto:realmasse@gmail.com">realmasse@gmail.com</a> · Effective December 2, 2026 (community added)</p>
+  </section>
+
+  <section class="card" lang="en" id="terms-en">
+    <h2>Community Terms of Use</h2>
+    <p>By posting text or photos to the Neungseon community you agree to these terms.</p>
+    <p><strong>Zero tolerance for objectionable content.</strong> Do not post insults, hate or discriminatory speech, harassment or threats; sexual, violent or gory content; ads, promotion or spam; other people's personal information (including recognizable photos of people without consent) or content that infringes copyright; or content that encourages breaking the law or park rules (entering closed areas, prohibited camping or cooking) or other illegal information. Such content is removed as soon as it is found and the poster is barred from the community.</p>
+    <p><strong>Reporting.</strong> Every post can be reported or its author blocked. A reported post is hidden from the reporter immediately, and a post with three reports is hidden automatically. The developer reviews reports within 24 hours and removes content or bars users as needed. Posts from users you block are not shown to you.</p>
+    <p><strong>Your content.</strong> You keep the rights to what you post and grant Neungseon a free license to show it to other users in the app. The license ends when you delete the post.</p>
+    <p><strong>Disclaimer.</strong> Trail conditions posted by users are not guaranteed to be accurate. Check official notices before you go.</p>
+    <p>Reports and questions: <a href="mailto:realmasse@gmail.com">realmasse@gmail.com</a> · Effective December 2, 2026</p>
   </section>
 
   <section class="card" lang="en" id="support-en">
